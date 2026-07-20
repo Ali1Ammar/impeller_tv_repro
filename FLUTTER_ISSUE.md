@@ -4,9 +4,8 @@
 
 ## Is there an existing issue for this?
 
-- I searched existing issues (#162033, #179268, #143573, #161303, #161304) — this
-  GPU (**PowerVR B-Series BXE-4-32**) on the **Vulkan** backend is not covered by
-  any of them.
+- I searched existing issues — this GPU (**PowerVR B-Series BXE-4-32**) on the
+  **Vulkan** backend is not covered.
 
 ## Backend confirmation (this is Vulkan, not GLES)
 
@@ -82,13 +81,6 @@ at startup (surface sizing), and an SELinux `avc: denied` on RenderThread readin
 Request: either **denylist Vulkan for PowerVR B-Series BXE-4-32** (fall back to
 GLES/Skia like other PowerVR parts) or investigate the Vulkan render-pass clear /
 damage-region path on this GPU.
-
-## Related issues
-
-- flutter/flutter#162033 — [Impeller] Re-enable PowerVR GPU support (tracking)
-- flutter/flutter#179268 — Gradients wrong after Vulkan→GLES fallback (PowerVR)
-- flutter/flutter#143573 — PowerVR precision-mismatch corruption
-- flutter/flutter#161303 / #161304 — PowerVR perf / render glitches
 
 ## Affected device
 
