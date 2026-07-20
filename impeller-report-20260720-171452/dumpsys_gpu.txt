@@ -1,0 +1,78 @@
+Stable Game Driver: unsupported
+Pre-release Game Driver: unsupported
+
+Memory snapshot for GPU 0:
+Global total: 151867392
+Proc 392 total: 226766848
+Proc 435 total: 10174464
+Proc 551 total: 6488064
+Proc 621 total: 40960
+Proc 1054 total: 27070464
+Proc 1312 total: 6488064
+Proc 1539 total: 13197312
+Proc 1556 total: 2121728
+Proc 4519 total: 64880640
+Proc 6284 total: 19468288
+Proc 7508 total: 63148032
+Proc 8079 total: 39030784
+
+driverPackageName = system
+driverVersionName = 
+driverVersionCode = 0
+driverBuildTime = 0
+glLoadingCount = 6
+glLoadingFailureCount = 0
+angleLoadingCount = 0
+angleLoadingFailureCount = 0
+vkLoadingCount = 2
+vkLoadingFailureCount = 0
+vulkanVersion = 4198400
+cpuVulkanVersion = 0
+glesVersion = 196610
+
+appPackageName = com.example.impeller_tv_repro
+driverVersionCode = 0
+cpuVulkanInUse = 0
+falsePrerotation = 0
+gles1InUse = 0
+glDriverLoadingTime: 232939778
+angleDriverLoadingTime:
+vkDriverLoadingTime: 208230444
+
+appPackageName = iq.almanasa.android
+driverVersionCode = 0
+cpuVulkanInUse = 0
+falsePrerotation = 0
+gles1InUse = 0
+glDriverLoadingTime: 232939778
+angleDriverLoadingTime:
+vkDriverLoadingTime: 156334111
+
+appPackageName = com.google.android.apps.tv.dreamx
+driverVersionCode = 0
+cpuVulkanInUse = 0
+falsePrerotation = 0
+gles1InUse = 0
+glDriverLoadingTime: 232939778 232939778
+angleDriverLoadingTime:
+vkDriverLoadingTime:
+
+appPackageName = com.google.android.apps.tv.launcherx
+driverVersionCode = 0
+cpuVulkanInUse = 0
+falsePrerotation = 0
+gles1InUse = 0
+glDriverLoadingTime: 232939778
+angleDriverLoadingTime:
+vkDriverLoadingTime:
+
+appPackageName = com.android.tv.settings
+driverVersionCode = 0
+cpuVulkanInUse = 0
+falsePrerotation = 0
+gles1InUse = 0
+glDriverLoadingTime: 232939778
+angleDriverLoadingTime:
+vkDriverLoadingTime:
+
+

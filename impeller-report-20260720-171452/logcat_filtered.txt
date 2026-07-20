@@ -1,0 +1,594 @@
+07-20 17:15:32.927   711  4577 I ActivityManager: Force stopping com.example.impeller_tv_repro appid=10101 user=0: from pid 8500
+07-20 17:15:33.259   711   847 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~VDIZqlgjc43wFEDie4Za5w==/com.example.impeller_tv_repro-cfFacD8fpaak_kxGayonZQ==/base.apk
+07-20 17:15:35.613   711  1530 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.example.impeller_tv_repro/.MainActivity} from uid 2000
+07-20 17:15:35.619   711  1530 V WindowManager: State movement: ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity from:null to:INITIALIZING reason:ActivityRecord ctor
+07-20 17:15:35.681   711  1530 D WindowManager: resumeTopActivityLocked: Restarting ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133}
+07-20 17:15:35.893   711   809 I ActivityManager: Start proc 8729:com.example.impeller_tv_repro/u0a101 for pre-top-activity {com.example.impeller_tv_repro/com.example.impeller_tv_repro.MainActivity}
+07-20 17:15:36.066   711  2095 V WindowManager: Moving to RESUMED: ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} (starting new instance) callers=com.android.server.wm.ActivityTaskSupervisor.realStartActivityLocked:935 com.android.server.wm.RootWindowContainer.startActivityForAttachedApplicationIfNeeded:1965 com.android.server.wm.RootWindowContainer.$r8$lambda$auelgeOhCvbItmS_07q5VFEb1ac:0 com.android.server.wm.RootWindowContainer$$ExternalSyntheticLambda2.apply:8 com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke:318 
+07-20 17:15:36.067   711  2095 V WindowManager: State movement: ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} from:INITIALIZING to:RESUMED reason:minimalResumeActivityLocked
+07-20 17:15:36.067   711  2095 V WindowManager: Sending position change to ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133}, onTop: true
+07-20 17:15:36.235   711   797 D WindowManager: allResumedActivitiesIdle: rootTask=133 ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} not idle
+07-20 17:15:36.236   711   797 D WindowManager: allResumedActivitiesIdle: rootTask=133 ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} not idle
+07-20 17:15:36.403   711   807 D TvInputManagerService: onPackageUpdateFinished(packageName=com.example.impeller_tv_repro)
+07-20 17:15:36.458   711   737 I WindowManager: Resumed activity; dropping state of: ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133}
+07-20 17:15:36.768   711   807 D TvInputManagerService: onPackageUpdateFinished(packageName=com.example.impeller_tv_repro)
+07-20 17:15:36.984   711  2095 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.example.impeller_tv_repro flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+07-20 17:15:36.999   711   808 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.example.impeller_tv_repro flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+07-20 17:15:36.999   711   808 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_REPLACED dat=package:com.example.impeller_tv_repro flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+07-20 17:15:37.257   711   797 I ActivityTaskManager: TFWD:notifyWindowsDrawn ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133}
+07-20 17:15:37.262   711   790 I ActivityTaskManager: TFWD:APP_START_OCCURRED(10101, com.example.impeller_tv_repro, 3, com.example.impeller_tv_repro.MainActivity, com.android.shell)
+07-20 17:15:37.266   711   797 D WindowManager: allResumedActivitiesIdle: rootTask=133 ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} not idle
+07-20 17:16:03.136   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.136   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.136   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.139   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:03.153   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.153   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.153   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.156   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:03.236   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.236   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.236   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.239   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:03.253   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.253   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.253   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.256   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:03.286   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.286   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.286   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.289   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:03.320   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.320   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.320   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.322   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:03.386   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.386   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.386   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.389   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:03.419   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.419   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.420   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.422   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:03.486   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.486   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.486   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.489   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:03.836   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.836   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.836   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.839   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:03.853   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.853   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.853   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.856   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:03.936   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.936   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.936   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.939   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:03.953   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:03.953   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:03.953   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:03.956   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:04.036   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.036   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.036   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.040   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:04.053   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.053   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.053   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.056   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:04.086   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.086   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.086   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.090   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:04.103   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.103   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.103   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.106   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:04.303   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.303   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.303   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.306   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:04.336   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.336   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.336   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.339   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:04.353   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.353   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.353   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.356   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:04.386   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.386   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.386   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.389   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:04.420   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.420   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.420   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.423   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:04.486   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.486   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.486   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.489   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:04.512  9116  9155 I TRuntime.CctTransportBackend: Making request to: https://firebaselogging.googleapis.com/v0cc/log/batch?format=json_proto3
+07-20 17:16:04.520   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.520   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.520   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.523   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:04.586   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.586   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.586   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.589   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:04.669   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.669   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.669   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.672   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:04.686   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:04.686   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:04.686   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:04.688   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:04.999  9116  9155 I TRuntime.CctTransportBackend: Status Code: 200
+07-20 17:16:05.036   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.036   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.037   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.039   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:05.069   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.070   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.070   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.072   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:05.153   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.153   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.153   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.156   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:05.169   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.170   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.170   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.172   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:05.253   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.253   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.253   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.256   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:05.269   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.269   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.269   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.272   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:05.353   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.353   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.353   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.355   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:05.369   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.369   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.369   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.372   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:05.586   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.586   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.586   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.589   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:05.604   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.604   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.604   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.606   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:05.669   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.669   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.669   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.672   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:05.753   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.753   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.753   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.755   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:05.769   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.769   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.769   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.772   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:05.836   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.836   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.836   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.838   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:05.919   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:05.919   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:05.919   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:05.923   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:06.069   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.069   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.069   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.072   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:06.086   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.086   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.086   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.089   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:06.169   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.169   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.169   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.172   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:06.186   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.186   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.186   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.189   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:06.253   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.253   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.253   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.255   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:06.336   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.336   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.336   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.339   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:06.353   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.353   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.353   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.355   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:06.420   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.420   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.420   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.422   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:06.536   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.536   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.536   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.538   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:06.553   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.553   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.553   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.555   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:06.586   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.586   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.586   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.589   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:06.603   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.603   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.603   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.605   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:06.636   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.636   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.636   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.639   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:06.669   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.669   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.669   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.672   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:06.753   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.753   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.753   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.755   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:06.769   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.769   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.769   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.772   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:06.803   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.803   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.803   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.805   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:06.853   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:06.853   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:06.853   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:06.855   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:07.019   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.019   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.019   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.022   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:07.103   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.103   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.103   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.105   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:07.119   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.120   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.120   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.122   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:07.153   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.153   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.153   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.155   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:07.169   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.169   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.170   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.172   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:07.253   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.253   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.253   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.255   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:07.269   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.269   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.269   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.272   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:07.303   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.303   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.303   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.305   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:07.369   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.369   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.369   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.372   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:07.569   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.569   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.569   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.572   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:07.586   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.586   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.586   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.589   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:07.653   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.653   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.653   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.656   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:07.720   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.720   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.720   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.722   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:07.803   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.803   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.803   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.805   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:07.819   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.820   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.820   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.822   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:07.853   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:07.853   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:07.853   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:07.855   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:08.003   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.003   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.003   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.006   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:08.036   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.036   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.036   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.039   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:08.103   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.103   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.103   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.105   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:08.170   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.170   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.170   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.173   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:08.253   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.253   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.253   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.255   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:08.269   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.269   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.269   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.272   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:08.353   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.353   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.353   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.355   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:08.369   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.370   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.370   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.372   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:08.553   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.553   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.553   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.555   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:08.569   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.570   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.570   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.572   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:08.653   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.653   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.653   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.655   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:08.670   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.670   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.670   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.672   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:08.736   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.736   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.736   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.739   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:08.769   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.769   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.769   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.772   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:08.786   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.786   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.786   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.789   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:08.819   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:08.819   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:08.819   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:08.822   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:09.053   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.053   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.053   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.056   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:09.070   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.070   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.070   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.072   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:09.153   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.153   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.153   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.155   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:09.169   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.170   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.170   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.172   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:09.253   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.253   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.253   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.256   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:09.269   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.270   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.270   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.272   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:09.303   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.303   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.303   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.305   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:09.369   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.370   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.370   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.372   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:09.520   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.520   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.520   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.522   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:09.536   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.536   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.536   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.539   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:09.619   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.620   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.620   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.622   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:09.636   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.636   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.636   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.639   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:09.669   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.669   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.670   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.672   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:09.686   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.686   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.686   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.689   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:09.719   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.719   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.719   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.722   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:09.803   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.803   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.803   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.805   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:09.819   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:09.820   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:09.820   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:09.822   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:10.019   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.020   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.020   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.022   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:10.036   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.036   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.036   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.039   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:10.069   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.070   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.070   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.072   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:10.153   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.153   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.153   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.156   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:10.170   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.170   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.170   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.172   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:10.203   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.203   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.203   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.206   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:10.219   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.220   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.220   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.222   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:10.303   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.303   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.303   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.305   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:10.320   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.320   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.320   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.322   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:10.453   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.453   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.453   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.456   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:10.553   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.553   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.553   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.556   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:10.570   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.570   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.570   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.572   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:10.636   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.636   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.637   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.639   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:10.669   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.670   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.670   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.672   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:10.686   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.686   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.686   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.689   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:10.786   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.786   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.786   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.789   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:10.803   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:10.803   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:10.803   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:10.806   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:11.186   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.186   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.186   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.189   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:11.270   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.270   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.270   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.272   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:11.286   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.286   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.286   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.289   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:11.320   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.320   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.320   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.322   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:11.386   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.386   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.386   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.389   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:11.469   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.470   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.470   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.472   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:11.486   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.486   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.486   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.489   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:11.570   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.570   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.570   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.572   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:11.586   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.586   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.586   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.589   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:11.686   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.686   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.686   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.689   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:11.770   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.770   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.770   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.772   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:11.786   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.786   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.786   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.789   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:11.886   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.886   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.886   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.889   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:11.903   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.903   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.903   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.906   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 
+07-20 17:16:11.970   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:11.970   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5556 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:11.970   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:11.972   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec046e90 
+07-20 17:16:12.003   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:12.003   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5558 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:12.003   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:12.005   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040cd0 
+07-20 17:16:12.086   393   480 E IMGSRV  : :442: DevmemAcquireCpuVirtAddr() failed (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED) in PVRSRVAcquireCPUMapping()
+07-20 17:16:12.086   393   480 E IMGSRV  : :828: MapperGetCPUAddresses: Failed to acquire CPU mapping for ID=5550 suballoc 0 (PVRSRV_ERROR_DEVICEMEM_MAP_FAILED)
+07-20 17:16:12.086   393   480 E IMGSRV  : :271: lock: Failed to lock buffer
+07-20 17:16:12.089   393   480 D RHWC2   : albert_hwc func=rtk_gdma_post line=1734 ,name_of_layer = SurfaceView[com.example.impeller_tv_repro/com.example.impeller_ ,zOrder = 0 ,psLayer = 0xebc82530 ,buffer = 0xec040340 

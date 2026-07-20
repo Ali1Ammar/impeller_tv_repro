@@ -1,0 +1,55 @@
+Device  : 10.223.233.198:5555
+Package : com.example.impeller_tv_repro
+Impeller: on
+Nav secs: 30
+Out     : impeller-report-20260720-171452
+
+== 1/7 device props + GPU ==
+EGL implementation : 1.5 Android META-EGL
+GLES: Imagination Technologies, PowerVR B-Series BXE-4-32, OpenGL ES 3.2 build 23.2@6491706
+
+== 2/7 build release APK (Impeller on) ==
+build OK
+== 3/7 install build/app/outputs/flutter-apk/app-release.apk ==
+Performing Streamed Install
+Success
+
+== 4/7 clear logcat + launch app ==
+
+== 5/7 try screen recording (best-effort) ==
+Unable to get output buffers (err=-38)
+Encoder failed (err=-38)
+
+== 6/7 auto-navigate D-pad for 30s to exercise the bug ==
+sent 55 D-pad events
+
+== stop recording + pull (if it worked) ==
+screenrecord produced no file (hw encoder err=-38 expected on G10) — visual bug is camera-captured; see repro-capture/ghosting_proof.png
+
+== 7/7 dump logcat + flutter doctor ==
+-- Impeller/backend lines --
+07-20 17:15:32.927   711  4577 I ActivityManager: Force stopping com.example.impeller_tv_repro appid=10101 user=0: from pid 8500
+07-20 17:15:33.259   711   847 E VerityUtils: Failed to measure fs-verity, errno 1: /data/app/~~VDIZqlgjc43wFEDie4Za5w==/com.example.impeller_tv_repro-cfFacD8fpaak_kxGayonZQ==/base.apk
+07-20 17:15:35.613   711  1530 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.example.impeller_tv_repro/.MainActivity} from uid 2000
+07-20 17:15:35.619   711  1530 V WindowManager: State movement: ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity from:null to:INITIALIZING reason:ActivityRecord ctor
+07-20 17:15:35.681   711  1530 D WindowManager: resumeTopActivityLocked: Restarting ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133}
+07-20 17:15:35.893   711   809 I ActivityManager: Start proc 8729:com.example.impeller_tv_repro/u0a101 for pre-top-activity {com.example.impeller_tv_repro/com.example.impeller_tv_repro.MainActivity}
+07-20 17:15:36.066   711  2095 V WindowManager: Moving to RESUMED: ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} (starting new instance) callers=com.android.server.wm.ActivityTaskSupervisor.realStartActivityLocked:935 com.android.server.wm.RootWindowContainer.startActivityForAttachedApplicationIfNeeded:1965 com.android.server.wm.RootWindowContainer.$r8$lambda$auelgeOhCvbItmS_07q5VFEb1ac:0 com.android.server.wm.RootWindowContainer$$ExternalSyntheticLambda2.apply:8 com.android.internal.util.function.pooled.PooledLambdaImpl.doInvoke:318 
+07-20 17:15:36.067   711  2095 V WindowManager: State movement: ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} from:INITIALIZING to:RESUMED reason:minimalResumeActivityLocked
+07-20 17:15:36.067   711  2095 V WindowManager: Sending position change to ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133}, onTop: true
+07-20 17:15:36.235   711   797 D WindowManager: allResumedActivitiesIdle: rootTask=133 ActivityRecord{3a99b36 u0 com.example.impeller_tv_repro/.MainActivity t133} not idle
+
+DONE. Artifacts:
+total 1152
+drwxr-xr-x  10 aliammar  staff     320 Jul 20 17:16 .
+drwxr-xr-x@ 22 aliammar  staff     704 Jul 20 17:14 ..
+-rw-r--r--   1 aliammar  staff    1754 Jul 20 17:14 dumpsys_gpu.txt
+-rw-r--r--   1 aliammar  staff     414 Jul 20 17:15 flutter_build.txt
+-rw-r--r--   1 aliammar  staff    3433 Jul 20 17:16 flutter_doctor.txt
+-rw-r--r--   1 aliammar  staff   29569 Jul 20 17:14 getprop.txt
+-rw-r--r--   1 aliammar  staff   91056 Jul 20 17:16 logcat_filtered.txt
+-rw-r--r--   1 aliammar  staff  365140 Jul 20 17:16 logcat_full.txt
+-rw-r--r--   1 aliammar  staff    3134 Jul 20 17:16 run.log
+-rw-r--r--   1 aliammar  staff   75436 Jul 20 17:14 surfaceflinger.txt
+
+Note: this is a VISUAL bug — release logcat is quiet, no crash/error expected.
