@@ -1,0 +1,10 @@
+# Capture environment
+model:        Smart TV
+product:      G10_4K_GB_NF_32BIT
+board/soc:    rtd6748
+android:      12 (API 31)
+abi:          armeabi-v7a
+fingerprint:  TCL/G10_4K_GB_NF_32BIT/G10:12/STT2.230203.001/AS10:user/release-keys
+gpu:          Imagination Technologies, PowerVR B-Series BXE-4-32, OpenGL ES 3.2 build 23.2@6491706
+screenrecord: FAILED (err=-38, hw encoder unavailable)
+screencap:    returns frozen/cached buffer (no motion sequence possible)
