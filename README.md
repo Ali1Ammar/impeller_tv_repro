@@ -32,6 +32,26 @@ flutter run --release -d <tv-device> --no-enable-impeller
 ```
 Rendering is clean and stable with Impeller off (Skia).
 
+## Automated capture
+
+`run_repro.sh` builds + installs the release APK, launches the app, auto-drives
+the D-pad over `adb`, and collects device/GPU/logcat/`flutter doctor` artifacts
+into a timestamped `impeller-report-*/` folder. Fully non-interactive.
+
+```bash
+./run_repro.sh                 # bug present (Impeller ON)
+IMPELLER=off ./run_repro.sh    # control run (Skia)
+DEV=host:port ./run_repro.sh   # override device
+```
+
+A completed capture lives in [`impeller-report-20260720-171452/`](impeller-report-20260720-171452/)
+(see its `SUMMARY.md`).
+
+> On the G10, on-device motion capture is impossible: `screenrecord` fails with
+> `err=-38` (no hw encoder) and `screencap` returns a cached buffer. Visual proof
+> is the phone-camera shot [`repro-capture/ghosting_proof.png`](repro-capture/ghosting_proof.png).
+> The defect is purely visual, so the release logcat is quiet (no crash/error).
+
 ## Notes
 - No assets, no network, no third-party packages — pure `flutter/material`.
 - `flutter --version`: Flutter 3.44.2 stable, engine `77e2e94772`.
