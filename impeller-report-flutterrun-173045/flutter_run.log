@@ -1,0 +1,49 @@
+Launching lib/main.dart on Smart TV in debug mode...
+Running Gradle task 'assembleDebug'...                              9.2s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...          16.3s
+I/FlutterActivityAndFragmentDelegate(10102): If you are attempting to set --enable-dart-profiling via Intent extras to launch a Flutter component outside of using the Flutter CLI, note that support for setting engine flags on Android via Intent will soon be dropped; see https://github.com/flutter/flutter/issues/180686 for more information on this breaking change. To migrate, set --enable-dart-profiling or any other flags specified via Intent extras on the command line instead or see https://github.com/flutter/flutter/blob/main/docs/engine/Flutter-Android-Engine-Flags.md for alternative methods.
+D/FlutterJNI(10102): Beginning load of flutter...
+D/FlutterJNI(10102): flutter (null) was loaded normally!
+I/flutter (10102): [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+D/FlutterRenderer(10102): Width is zero. 0,0
+Syncing files to device Smart TV...                                168ms
+
+Flutter run key commands.
+r Hot reload. 🔥🔥🔥
+R Hot restart.
+h List all available interactive commands.
+d Detach (terminate "flutter run" but leave application running).
+c Clear the screen
+q Quit (terminate the application on the device).
+
+A Dart VM Service on Smart TV is available at: http://127.0.0.1:51850/X6NZu-8KjeI=/
+The Flutter DevTools debugger and profiler on Smart TV is available at: http://127.0.0.1:51850/X6NZu-8KjeI=/devtools/?uri=ws://127.0.0.1:51850/X6NZu-8KjeI=/ws
+I/Choreographer(10102): Skipped 280 frames!  The application may be doing too much work on its main thread.
+D/FlutterRenderer(10102): Width is zero. 0,0
+D/FlutterRenderer(10102): Width is zero. 0,0
+D/FlutterJNI(10102): Sending viewport metrics to the engine.
+W/libc    (10102): Access denied finding property "persist.vendor.gralloc.debugUsage"
+E/ion     (10102): ioctl c0044901 failed with code -1: Inappropriate ioctl for device
+I/DMABUFHEAPS(10102): Using : Non-legacy ION heaps
+W/RenderThread(10102): type=1400 audit(0.0:604): avc: denied { read } for name="u:object_r:vendor_factory_prop:s0" dev="tmpfs" ino=9988 scontext=u:r:untrusted_app:s0:c101,c256,c512,c768 tcontext=u:object_r:vendor_factory_prop:s0 tclass=file permissive=0 app=com.example.impeller_tv_repro
+W/libc    (10102): Access denied finding property "odm.tcl.factory.pmode"
+W/libc    (10102): Access denied finding property "vendor.product.pvr.debug_level"
+E/IMGSRV  (10102): :3257: platform=rtd6748, qos_mode=32, gGROUP_SELECTION=1, prop_level=0 
+E/IMGSRV  (10102): :2423: albert-platform=rtd6748, qos_mode=32, gGROUP_SELECTION=1
+E/IMGSRV  (10102): :2445: albert-tex LOSSY set to: 75
+W/RenderThread(10102): type=1400 audit(0.0:605): avc: denied { write } for name="property_service" dev="tmpfs" ino=10031 scontext=u:r:untrusted_app:s0:c101,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.example.impeller_tv_repro
+W/libc    (10102): Unable to set property "debug.is_esticker" to "0": connection failed; errno=13 (Permission denied)
+W/libc    (10102): Unable to set property "enable.lossless" to "0": connection failed; errno=13 (Permission denied)
+W/RenderThread(10102): type=1400 audit(0.0:606): avc: denied { write } for name="property_service" dev="tmpfs" ino=10031 scontext=u:r:untrusted_app:s0:c101,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=com.example.impeller_tv_repro
+D/ViewRootImpl[MainActivity](10102): pendingDrawFinished. Waiting on draw reported mDrawsNeededToReport=1
+I/Choreographer(10102): Skipped 80 frames!  The application may be doing too much work on its main thread.
+D/ViewRootImpl[MainActivity](10102): TFWD:Creating frameCompleteCallback mNextDrawUseBlastSync=false mReportNextDraw=true commitCallbacks size=0
+D/ViewRootImpl[MainActivity](10102): TFWD:Creating frameDrawingCallback nextDrawUseBlastSync=false reportNextDraw=true hasBlurUpdates=false
+D/ViewRootImpl[MainActivity](10102): TFWD:Received frameDrawingCallback frameNum=1. Creating transactionCompleteCallback=false
+D/ViewRootImpl[MainActivity](10102): TFWD:Received frameCompleteCallback frameNum=1
+D/ViewRootImpl[MainActivity](10102): TFWD:reportDrawFinished
+I/OpenGLRenderer(10102): TFWD:First frame:com.example.impeller_tv_repro/com.example.impeller_tv_repro.MainActivity, duration=1350ms; Flags=1, FrameTimelineVsyncId=106145, IntendedVsync=3208410221834, Vsync=3209743555114, InputEventId=0, HandleInputStart=3209749556975, AnimationStart=3209749569567, PerformTraversalsStart=3209749576493, DrawStart=3209751570975, FrameDeadline=3208426888500, FrameInterval=3209749336901, FrameStartTime=16666666, SyncQueued=3209753384419, SyncStart=3209774665567, IssueDrawCommandsStart=3209776222900, SwapBuffers=3209780768789, FrameCompleted=3209782344938, DequeueBufferDuration=0, QueueBufferDuration=1132630, GpuCompleted=3209782305234, SwapBuffersCompleted=3209782344938, DisplayPresentTime=0, 
+D/FlutterJNI(10102): Sending viewport metrics to the engine.
+D/ProfileInstaller(10102): Installing profile for com.example.impeller_tv_repro
+Lost connection to device.

@@ -1,8 +1,8 @@
 # Miscellaneous
 *.class
 *.log
-# ...but keep captured repro run logs
-!impeller-report-*/run.log
+# ...but keep captured repro run logs (run.log, flutter_run.log, etc.)
+!impeller-report-*/*.log
 *.pyc
 *.swp
 .DS_Store

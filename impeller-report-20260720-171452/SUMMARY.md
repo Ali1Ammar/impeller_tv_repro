@@ -17,8 +17,10 @@ Automated run of `run_repro.sh` (Impeller ON) against the live TCL G10.
 - **GPU**: Imagination PowerVR B-Series **BXE-4-32**, OpenGL ES 3.2, driver `23.2@6491706`
 - **Device**: TCL G10, fingerprint `TCL/G10_4K_GB_NF_32BIT/G10:12/STT2.230203.001/AS10:user/release-keys`
 - **OS/ABI**: Android 12 (API 31), **armeabi-v7a (32-bit)**, no 64-bit abilist
-- **Backend**: Impeller **OpenGL ES** (Vulkan denylisted on PowerVR per flutter/flutter#162033)
-- **EGL stale-frame-relevant extensions present**: `EGL_KHR_partial_update`, `EGL_EXT_buffer_age`, `EGL_ANDROID_front_buffer_auto_refresh` — consistent with partial-update / buffer-age damage-region ghosting hypothesis in FLUTTER_ISSUE.md.
+- **Backend**: Impeller **Vulkan** — confirmed later via attached `flutter run`
+  (`android_context_vk_impeller.cc`: "Using the Impeller rendering backend (Vulkan)").
+  Vulkan is *not* denylisted for BXE-4-32 in this version. (This capture's
+  monkey-launch did not log the backend line; see the `flutterrun` report.)
 
 ## Notes
 - The defect is **purely visual** (stale/ghosted frames not cleared). It does not

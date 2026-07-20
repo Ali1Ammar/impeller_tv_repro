@@ -1,7 +1,13 @@
 # impeller_tv_repro
 
-Minimal reproduction of **stale / ghosted frames under Impeller (OpenGL ES)** on
+Minimal reproduction of **stale / ghosted frames under Impeller (Vulkan)** on
 TCL Android TV with an **Imagination PowerVR B-Series BXE-4-32** GPU.
+
+> Backend confirmed **Vulkan** (not GLES) on Flutter 3.44.2 / engine `77e2e94772`,
+> in both debug and release:
+> `Using the Impeller rendering backend (Vulkan).`
+> (`android_context_vk_impeller.cc`). Visible only when attached via
+> `flutter run --verbose-system-logs`.
 
 ## Symptom
 Navigating a TV-style grid (vertical list of horizontal carousels) with the
@@ -17,7 +23,7 @@ Impeller (Skia) renders correctly.
 | GPU | **Imagination PowerVR B-Series BXE-4-32**, OpenGL ES 3.2, driver `23.2@6491706` |
 | OS | Android 12 (API 31) |
 | ABI | **armeabi-v7a (32-bit)** |
-| Backend | Impeller **OpenGL ES** (Vulkan denylisted on PowerVR per flutter/flutter#162033) |
+| Backend | Impeller **Vulkan** (confirmed via `android_context_vk_impeller.cc`; not denylisted for BXE-4-32) |
 
 ## Reproduce (bug present)
 ```bash
