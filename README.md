@@ -40,13 +40,16 @@ Rendering is clean and stable with Impeller off (Skia).
 
 ## Automated capture
 
-`run_repro.sh` builds + installs the release APK, launches the app, auto-drives
-the D-pad over `adb`, and collects device/GPU/logcat/`flutter doctor` artifacts
-into a timestamped `impeller-report-*/` folder. Fully non-interactive.
+`run_repro.sh` builds + installs the APK, launches the app, auto-drives the
+D-pad over `adb`, records the Impeller backend line (via a short attached
+`flutter run --verbose-system-logs` → `backend.txt`), and collects
+device/GPU/logcat/`flutter doctor` artifacts into a timestamped
+`impeller-report-*/` folder. Fully non-interactive.
 
 ```bash
-./run_repro.sh                 # bug present (Impeller ON)
+./run_repro.sh                 # bug present (Impeller ON, release)
 IMPELLER=off ./run_repro.sh    # control run (Skia)
+BUILD=debug ./run_repro.sh     # debug build (verbose engine logs)
 DEV=host:port ./run_repro.sh   # override device
 ```
 
