@@ -1,12 +1,14 @@
 # impeller_tv_repro
 
-Minimal reproduction of **stale / ghosted frames under Impeller (Vulkan)** on
-TCL Android TV with an **Imagination PowerVR B-Series BXE-4-32** GPU.
+Minimal reproduction of **stale / ghosted frames under Impeller's Vulkan backend**
+on TCL Android TV with an **Imagination PowerVR B-Series BXE-4-32** GPU.
 
-> Backend confirmed **Vulkan** (not GLES) on Flutter 3.44.2 / engine `77e2e94772`,
-> in both debug and release:
-> `Using the Impeller rendering backend (Vulkan).`
-> (`android_context_vk_impeller.cc`). Visible only when attached via
+> **Vulkan-specific.** The default backend here is **Vulkan**
+> (`android_context_vk_impeller.cc`) and it ghosts. Forcing the **OpenGLES**
+> backend (`android_context_gl_impeller.cc`) on the same device renders
+> **correctly** — so the bug is the Vulkan path on this GPU, not Impeller in
+> general. Confirmed on Flutter 3.44.2 / engine `77e2e94772`, debug and release.
+> The backend line is only visible when attached via
 > `flutter run --verbose-system-logs`.
 
 ## Symptom
@@ -33,10 +35,22 @@ Then use the D-pad: move down through the collections and across the carousels.
 Watch previous rows fail to clear / ghost.
 
 ## Confirm the fix
+Two verified workarounds:
+
+**A. Force the OpenGLES backend** (keeps Impeller). Add to `AndroidManifest.xml`
+`<application>` (a commented-out block is already there):
+```xml
+<meta-data android:name="io.flutter.embedding.android.ImpellerBackend"
+           android:value="opengles" />
+```
+
+**B. Disable Impeller** (Skia):
 ```bash
 flutter run --release -d <tv-device> --no-enable-impeller
 ```
-Rendering is clean and stable with Impeller off (Skia).
+
+Both render cleanly. `repro-capture/backend_*.txt` holds the captured backend
+lines for the buggy (Vulkan) and working (OpenGLES) cases.
 
 ## Automated capture
 

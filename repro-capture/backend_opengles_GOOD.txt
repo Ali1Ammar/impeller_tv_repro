@@ -1,0 +1,1 @@
+I/flutter (21782): [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).

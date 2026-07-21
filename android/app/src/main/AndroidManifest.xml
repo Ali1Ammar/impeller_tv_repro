@@ -30,6 +30,15 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
+        <!-- WORKAROUND (leave commented so the repro shows the bug by default):
+             forcing Impeller onto the OpenGLES backend renders CORRECTLY on this
+             device — the ghosting is specific to the default Vulkan backend on
+             PowerVR B-Series BXE-4-32. Mirrors engine switch `impeller-backend=opengles`.
+        <meta-data
+            android:name="io.flutter.embedding.android.ImpellerBackend"
+            android:value="opengles" />
+        -->
+
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and

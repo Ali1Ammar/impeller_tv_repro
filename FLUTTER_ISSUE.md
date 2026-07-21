@@ -1,20 +1,41 @@
 ## Title
 
-[Impeller][Vulkan] Stale / ghosted frames not cleared on TCL Android TV (PowerVR B-Series BXE-4-32, Realtek RTD6748, 32-bit)
+[Impeller][Vulkan] Stale / ghosted frames not cleared on TCL Android TV (PowerVR B-Series BXE-4-32) — OpenGLES backend renders correctly
 
 ## Is there an existing issue for this?
 
 - I searched existing issues — this GPU (**PowerVR B-Series BXE-4-32**) on the
   **Vulkan** backend is not covered.
 
-## Backend confirmation (this is Vulkan, not GLES)
+## Summary
 
-On this device Impeller selects the **Vulkan** backend — Vulkan is *not*
-denylisted for BXE-4-32 in this version. Confirmed in **both debug and release**
-by attaching with `flutter run --verbose-system-logs`:
+On a TCL G10 Android TV (Imagination **PowerVR B-Series BXE-4-32**), Impeller
+defaults to the **Vulkan** backend and produces **stale / ghosted frames** — the
+previous frame is not cleared, so old UI stays composited over the new UI while
+navigating. Forcing Impeller onto the **OpenGLES** backend on the *same device*
+renders **correctly**. So this is **Vulkan-backend-specific on this GPU**, not a
+general Impeller problem.
 
+## Backend confirmation
+
+Backend lines captured by attaching with `flutter run --verbose-system-logs`
+(same in debug and release):
+
+**Default (Vulkan) — BUG:**
 ```
 I/flutter: [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
+```
+
+**Forced OpenGLES — CORRECT:**
+```
+I/flutter: [IMPORTANT:flutter/shell/platform/android/android_context_gl_impeller.cc(104)] Using the Impeller rendering backend (OpenGLES).
+```
+
+OpenGLES was forced via manifest meta-data (mirrors engine switch
+`impeller-backend=opengles`):
+```xml
+<meta-data android:name="io.flutter.embedding.android.ImpellerBackend"
+           android:value="opengles" />
 ```
 
 ## Steps to reproduce
@@ -22,7 +43,7 @@ I/flutter: [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller
 Minimal standalone reproduction: https://github.com/Ali1Ammar/impeller_tv_repro
 (pure `flutter/material`, no assets, no network, no third-party packages).
 
-1. Run the app with Impeller **enabled** (the default) on a TCL G10 Android TV:
+1. Run the app with Impeller enabled (the default → Vulkan) on a TCL G10 Android TV:
    ```bash
    flutter run --release -d <tv-device>
    ```
@@ -33,18 +54,13 @@ Minimal standalone reproduction: https://github.com/Ali1Ammar/impeller_tv_repro
 ## Expected results
 
 Each frame fully replaces the previous one — smooth navigation, no residual
-imagery. This is exactly what happens with Impeller **disabled** (Skia):
+imagery. This is exactly what happens on the **OpenGLES** backend and with
+Impeller disabled (Skia).
 
-```bash
-flutter run --release -d <tv-device> --no-enable-impeller
-```
-
-Rendering is clean and stable.
-
-## Actual results
+## Actual results (Vulkan backend)
 
 Previous frames are **not cleared** — old UI stays ghosted/floating above the
-new UI on the Impeller **Vulkan** backend:
+new UI:
 
 - Navigating down, the upper collections **repeatedly reappear/redraw**, so the
   list looks like it loops and it's hard to reach the target section.
@@ -54,8 +70,40 @@ new UI on the Impeller **Vulkan** backend:
 - The stale layer stays frozen, then disappears later; the UI **visibly shakes /
   stutters**; animations are choppy.
 
-**Workaround:** setting `io.flutter.embedding.android.EnableImpeller=false`
-(Skia) fully fixes it — rendering becomes clean and stable.
+## Workarounds (both verified on-device)
+
+1. **Force the OpenGLES backend** (keeps Impeller) — renders correctly:
+   ```xml
+   <meta-data android:name="io.flutter.embedding.android.ImpellerBackend"
+              android:value="opengles" />
+   ```
+2. **Disable Impeller** (Skia): `io.flutter.embedding.android.EnableImpeller=false`
+   / `flutter run --no-enable-impeller`.
+
+## Suspected cause
+
+Because OpenGLES is correct and only Vulkan ghosts, this points at the **Vulkan
+backend's framebuffer-clear path** on PowerVR B-Series — e.g. a render-pass
+attachment `loadOp` set to `LOAD` (preserve) instead of `CLEAR`/`DONT_CARE`, or a
+swapchain damage-region / stale-image-reuse issue specific to this driver. The
+GLES backend on the same GPU clears correctly.
+
+Request: either **denylist the Vulkan backend for PowerVR B-Series BXE-4-32** so
+the engine falls back to the working OpenGLES path automatically, or fix the
+Vulkan render-pass clear / damage-region handling on this GPU.
+
+## Affected device
+
+| | |
+|---|---|
+| Model | TCL Smart TV **G10** (`G10_4K_GB_NF_32BIT`) |
+| SoC | Realtek **RTD6748** |
+| GPU | **Imagination PowerVR B-Series BXE-4-32**, OpenGL ES 3.2, driver `23.2@6491706` |
+| OS | Android 12 (API 31) |
+| ABI | **armeabi-v7a (32-bit)** (no 64-bit abilist) |
+| Backend (default) | Impeller **Vulkan** — ghosts (`android_context_vk_impeller.cc`) |
+| Backend (forced) | Impeller **OpenGLES** — correct (`android_context_gl_impeller.cc`) |
+| Fingerprint | `TCL/G10_4K_GB_NF_32BIT/G10:12/STT2.230203.001/AS10:user/release-keys` |
 
 ## Screenshots / video
 
@@ -68,48 +116,11 @@ border.
 > cached/frozen buffer. A phone-camera video of the TV showing the motion/shake
 > is attached separately.
 
-## Suspected cause
-
-Ghosting indicates the framebuffer is **not fully cleared between frames** on the
-Vulkan backend for this GPU — consistent with a render-pass **`loadOp`** /
-attachment-clear or swapchain damage-region issue on PowerVR B-Series, where the
-previous frame's contents are preserved (`LOAD`) instead of cleared/`DONT_CARE`.
-The EGL/Vulkan surface also emits repeated `D/FlutterRenderer: Width is zero. 0,0`
-at startup (surface sizing), and an SELinux `avc: denied` on RenderThread reading
-`vendor_factory_prop` — noted for completeness, not assumed causal.
-
-Request: either **denylist Vulkan for PowerVR B-Series BXE-4-32** (fall back to
-GLES/Skia like other PowerVR parts) or investigate the Vulkan render-pass clear /
-damage-region path on this GPU.
-
-## Affected device
-
-| | |
-|---|---|
-| Model | TCL Smart TV **G10** (`G10_4K_GB_NF_32BIT`) |
-| SoC | Realtek **RTD6748** |
-| GPU | **Imagination PowerVR B-Series BXE-4-32**, OpenGL ES 3.2, driver `23.2@6491706` |
-| OS | Android 12 (API 31) |
-| ABI | **armeabi-v7a (32-bit)** (no 64-bit abilist) |
-| Backend | Impeller **Vulkan** (confirmed via `android_context_vk_impeller.cc`) |
-| Fingerprint | `TCL/G10_4K_GB_NF_32BIT/G10:12/STT2.230203.001/AS10:user/release-keys` |
-
 ## Logs
 
 A `monkey`/`am`-launched build logs nothing useful; the backend line is only
-visible when **attached**. Captured with `flutter run --verbose-system-logs`
-(same output in debug and release):
-
-```
-I/FlutterActivityAndFragmentDelegate: ... (dart-profiling intent notice)
-I/flutter: [IMPORTANT:flutter/shell/platform/android/android_context_vk_impeller.cc(62)] Using the Impeller rendering backend (Vulkan).
-D/FlutterRenderer: Width is zero. 0,0
-D/FlutterRenderer: Width is zero. 0,0
-I/OpenGLRenderer: TFWD:First frame:com.example.impeller_tv_repro/.MainActivity, duration=1350ms; ...
-```
-
-No `E/flutter`, FATAL, ANR, or tombstone — the defect is purely visual, not a
-crash.
+visible when **attached**. No `E/flutter`, FATAL, ANR, or tombstone in any run —
+the defect is purely visual, not a crash.
 
 ## Flutter Doctor output
 
